@@ -1,5 +1,9 @@
 # mpd-alsa-docker
 
+## Notice
+
+Upgrade to 0.25.1 is still pending. This will be solved ASAP.  
+
 ## References
 
 First and foremost, the reference to the awesome projects:
