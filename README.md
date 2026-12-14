@@ -2,7 +2,7 @@
 
 ## Notice
 
-Upgrade to 0.25.1 is still pending. This will be solved ASAP.  
+Upgrade to 0.25.2 is still pending. This will be solved ASAP.
 
 ## References
 
@@ -62,7 +62,7 @@ Keep in mind that the `legacy` branch will not be updated with new features. Onl
 ## MPD Source code
 
 The source code for the patched MPD is in this GitHub [repo](https://github.com/GioF71/MPD).
-The `v0.25.1` tag is in-line with the GitHub [upstream repo](https://github.com/MusicPlayerDaemon/MPD) at version 0.25.1.
+The `v0.25.1` tag is in-line with the GitHub [upstream repo](https://github.com/MusicPlayerDaemon/MPD) at version 0.25.2.
 The `v0.25.1-ups` tag contains a patch which is used when `INTEGER_UPSAMPLING` is set to `yes`. Use at your own risk.
 Two binaries are available in the container image:
 
@@ -77,7 +77,7 @@ The `mpdscribble` version depends on the base image. See the following table:
 
 Base Image|Tags|Compiled MPD version|Repo MPD version|MPDScribble version
 :---|:---|:---|:---|:---
-giof71/mpd-compiler:trixie|**latest**, **stable**, trixie|0.25.1|[0.24.4](https://packages.debian.org/trixie/mpd)|[0.24](https://packages.debian.org/trixie/mpdscribble)
+giof71/mpd-compiler:trixie|**latest**, **stable**, trixie|0.25.2|[0.24.4](https://packages.debian.org/trixie/mpd)|[0.24](https://packages.debian.org/trixie/mpdscribble)
 debian:trixie-slim|**vanilla-latest**, **vanilla-stable**, **vanilla**, vanilla-trixie|-|[0.24.4](https://packages.debian.org/trixie/mpd)|[0.24](https://packages.debian.org/trixie/mpdscribble)
 
 ## Usage

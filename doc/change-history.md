@@ -2,6 +2,7 @@
 
 Date|Major Changes
 :---|:---
+2026-12-14|Bump to version 0.25.2 (see issue [#494](https://github.com/GioF71/mpd-alsa-docker/issues/494))
 2026-12-06|Bump to version 0.25.1 (see issue [#491](https://github.com/GioF71/mpd-alsa-docker/issues/491))
 2026-11-12|Bump to version 0.24.19 (see issue [#488](https://github.com/GioF71/mpd-alsa-docker/issues/488))
 2026-11-05|Bump to version 0.24.18 (see issue [#486](https://github.com/GioF71/mpd-alsa-docker/issues/486))
