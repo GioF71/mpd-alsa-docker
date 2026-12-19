@@ -1,7 +1,7 @@
 #!/bin/bash
 
 TODAY=$(date '+%Y-%m-%d')
-MPD_VERSION=0.25.1
+MPD_VERSION=0.25.2
 
 echo "TODAY=${TODAY}"
 
