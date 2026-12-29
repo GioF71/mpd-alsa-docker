@@ -1,9 +1,5 @@
 # mpd-alsa-docker
 
-## Notice
-
-Upgrade to 0.25.2 is still pending. This will be solved ASAP.
-
 ## References
 
 First and foremost, the reference to the awesome projects:
@@ -76,7 +72,7 @@ The `mpdscribble` version depends on the base image. See the following table:
 
 Base Image|Tags|Compiled MPD version|Repo MPD version|MPDScribble version
 :---|:---|:---|:---|:---
-giof71/mpd-compiler:trixie|**latest**, **stable**, trixie|0.25.2|[0.24.4](https://packages.debian.org/trixie/mpd)|[0.24](https://packages.debian.org/trixie/mpdscribble)
+giof71/mpd-compiler:trixie|**latest**, **stable**, trixie|0.25.3|[0.24.4](https://packages.debian.org/trixie/mpd)|[0.24](https://packages.debian.org/trixie/mpdscribble)
 debian:trixie-slim|**vanilla-latest**, **vanilla-stable**, **vanilla**, vanilla-trixie|-|[0.24.4](https://packages.debian.org/trixie/mpd)|[0.24](https://packages.debian.org/trixie/mpdscribble)
 
 ## Usage
